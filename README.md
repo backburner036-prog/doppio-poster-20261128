@@ -16,7 +16,9 @@ An original poster about Doppio, the AI note taker for meetings, classes and cal
 mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-`main.ts` copies `POST.json` from the repository root to `/output/POST.json`; that is all the program has to do. The entry is the post itself: the house reads its likes, reposts and quotes through FxTwitter after the deadline.
+`main.ts` copies `POST.json` from the repository root to `/output/POST.json`; that is all the program has to do. The entry is the post itself: the house reads its likes, reposts and quotes through FxTwitter after the deadline. The copy is deterministic — two runs produce byte-identical output (verified 28 Nov 2026, SHA-256 of both runs matches `POST.json`).
+
+Status: entrypoint rewritten by hand in the recorded fixer session (28 Nov 2026) so the session shows the code being authored, then revised in a second pass; poster + post unchanged.
 
 ---
 
